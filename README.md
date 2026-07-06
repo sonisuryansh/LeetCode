@@ -8,6 +8,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0015-3sum](https://github.com/sonisuryansh/LeetCode/tree/master/0015-3sum) |
 | [0016-3sum-closest](https://github.com/sonisuryansh/LeetCode/tree/master/0016-3sum-closest) |
 | [0054-spiral-matrix](https://github.com/sonisuryansh/LeetCode/tree/master/0054-spiral-matrix) |
+| [0074-search-a-2d-matrix](https://github.com/sonisuryansh/LeetCode/tree/master/0074-search-a-2d-matrix) |
 ## Hash Table
 |  |
 | ------- |
@@ -44,8 +45,13 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0054-spiral-matrix](https://github.com/sonisuryansh/LeetCode/tree/master/0054-spiral-matrix) |
+| [0074-search-a-2d-matrix](https://github.com/sonisuryansh/LeetCode/tree/master/0074-search-a-2d-matrix) |
 ## Simulation
 |  |
 | ------- |
 | [0054-spiral-matrix](https://github.com/sonisuryansh/LeetCode/tree/master/0054-spiral-matrix) |
+## Binary Search
+|  |
+| ------- |
+| [0074-search-a-2d-matrix](https://github.com/sonisuryansh/LeetCode/tree/master/0074-search-a-2d-matrix) |
 <!---LeetCode Topics End-->
