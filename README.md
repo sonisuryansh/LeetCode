@@ -13,6 +13,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0704-binary-search](https://github.com/sonisuryansh/LeetCode/tree/master/0704-binary-search) |
 | [0733-flood-fill](https://github.com/sonisuryansh/LeetCode/tree/master/0733-flood-fill) |
 | [0766-toeplitz-matrix](https://github.com/sonisuryansh/LeetCode/tree/master/0766-toeplitz-matrix) |
+| [0832-flipping-an-image](https://github.com/sonisuryansh/LeetCode/tree/master/0832-flipping-an-image) |
 ## Hash Table
 |  |
 | ------- |
@@ -54,6 +55,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0141-linked-list-cycle](https://github.com/sonisuryansh/LeetCode/tree/master/0141-linked-list-cycle) |
 | [0202-happy-number](https://github.com/sonisuryansh/LeetCode/tree/master/0202-happy-number) |
 | [0344-reverse-string](https://github.com/sonisuryansh/LeetCode/tree/master/0344-reverse-string) |
+| [0832-flipping-an-image](https://github.com/sonisuryansh/LeetCode/tree/master/0832-flipping-an-image) |
 ## Sorting
 |  |
 | ------- |
@@ -67,10 +69,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0240-search-a-2d-matrix-ii](https://github.com/sonisuryansh/LeetCode/tree/master/0240-search-a-2d-matrix-ii) |
 | [0733-flood-fill](https://github.com/sonisuryansh/LeetCode/tree/master/0733-flood-fill) |
 | [0766-toeplitz-matrix](https://github.com/sonisuryansh/LeetCode/tree/master/0766-toeplitz-matrix) |
+| [0832-flipping-an-image](https://github.com/sonisuryansh/LeetCode/tree/master/0832-flipping-an-image) |
 ## Simulation
 |  |
 | ------- |
 | [0054-spiral-matrix](https://github.com/sonisuryansh/LeetCode/tree/master/0054-spiral-matrix) |
+| [0832-flipping-an-image](https://github.com/sonisuryansh/LeetCode/tree/master/0832-flipping-an-image) |
 ## Binary Search
 |  |
 | ------- |
@@ -121,4 +125,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0344-reverse-string](https://github.com/sonisuryansh/LeetCode/tree/master/0344-reverse-string) |
+## Bit Manipulation
+|  |
+| ------- |
+| [0832-flipping-an-image](https://github.com/sonisuryansh/LeetCode/tree/master/0832-flipping-an-image) |
 <!---LeetCode Topics End-->
