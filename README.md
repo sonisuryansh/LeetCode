@@ -14,6 +14,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0001-two-sum](https://github.com/sonisuryansh/LeetCode/tree/master/0001-two-sum) |
 | [0141-linked-list-cycle](https://github.com/sonisuryansh/LeetCode/tree/master/0141-linked-list-cycle) |
+| [0202-happy-number](https://github.com/sonisuryansh/LeetCode/tree/master/0202-happy-number) |
 ## Linked List
 |  |
 | ------- |
@@ -31,6 +32,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0002-add-two-numbers](https://github.com/sonisuryansh/LeetCode/tree/master/0002-add-two-numbers) |
+| [0202-happy-number](https://github.com/sonisuryansh/LeetCode/tree/master/0202-happy-number) |
 ## Recursion
 |  |
 | ------- |
@@ -46,6 +48,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0082-remove-duplicates-from-sorted-list-ii](https://github.com/sonisuryansh/LeetCode/tree/master/0082-remove-duplicates-from-sorted-list-ii) |
 | [0086-partition-list](https://github.com/sonisuryansh/LeetCode/tree/master/0086-partition-list) |
 | [0141-linked-list-cycle](https://github.com/sonisuryansh/LeetCode/tree/master/0141-linked-list-cycle) |
+| [0202-happy-number](https://github.com/sonisuryansh/LeetCode/tree/master/0202-happy-number) |
 ## Sorting
 |  |
 | ------- |
